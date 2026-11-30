@@ -1,0 +1,49 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# native
+ios/
+android/
+
+# env & secrets — the DeepSeek key never touches the repo
+.env
+.env.*
+!.env.example
+
+# local database & backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+
+# build / test output
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# logs
+*.log
+npm-debug.log*
+yarn-error.log*
